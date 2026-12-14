@@ -38,3 +38,12 @@ color: white;
 text-align: center;
 padding: 15px;
 }
+
+section {
+    text-align: center;
+}
+
+section ul {
+    list-style: none;
+    padding: 0;
+}
